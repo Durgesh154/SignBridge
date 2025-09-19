@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNBRIDGE - Bridging Communication</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">SIGNBRIDGE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#hand-signs">Hand Signs</a></li>
+            <li><a href="#scan">Scan in Real-time</a></li>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#about-us">About Us</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in-up">SIGNBRIDGE</h1>
+            <p class="fade-in-up delay-1">Bridging Communication for the Deaf and Mute</p>
+            <a href="#scan" class="cta-button fade-in-up delay-2">Try Demo</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="problem" class="section">
+            <h2 class="section-title fade-in">The Challenge</h2>
+            <div class="card fade-in delay-1">
+                <p>Imagine a world where daily conversations, simple transactions, and even doctor visits become daunting because of a communication barrier. For the deaf and mute community, this is a reality. They often face isolation and are excluded from vital social and economic interactions due to the lack of accessible communication tools. This disconnect hinders their ability to fully participate in society and access essential services.</p>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="section bg-light-blue">
+            <h2 class="section-title fade-in">How It Works</h2>
+            <div class="how-it-works-container">
+                <div class="step fade-in delay-1">
+                    <div class="icon-circle"><i class="fas fa-video"></i></div>
+                    <h3>Step 1: Capture</h3>
+                    <p>A user signs in front of a camera on their device.</p>
+                </div>
+                <div class="arrow fade-in delay-2"><i class="fas fa-arrow-right"></i></div>
+                <div class="step fade-in delay-3">
+                    <div class="icon-circle"><i class="fas fa-brain"></i></div>
+                    <h3>Step 2: Process</h3>
+                    <p>Our AI model processes the video to detect gestures and movements.</p>
+                </div>
+                <div class="arrow fade-in delay-4"><i class="fas fa-arrow-right"></i></div>
+                <div class="step fade-in delay-5">
+                    <div class="icon-circle"><i class="fas fa-comment-alt"></i></div>
+                    <h3>Step 3: Translate</h3>
+                    <p>The system translates the sign into text or speech in real-time.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hand-signs" class="section">
+            <h2 class="section-title fade-in">Hand Sign Library</h2>
+            <div class="hand-sign-grid fade-in delay-1">
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=A" alt="Hand sign for A">
+                    <p>Letter A</p>
+                </div>
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=B" alt="Hand sign for B">
+                    <p>Letter B</p>
+                </div>
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=C" alt="Hand sign for C">
+                    <p>Letter C</p>
+                </div>
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=hello" alt="Hand sign for Hello">
+                    <p>Hello</p>
+                </div>
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=thank+you" alt="Hand sign for Thank You">
+                    <p>Thank You</p>
+                </div>
+                <div class="sign-card">
+                    <img src="https://via.placeholder.com/150?text=love" alt="Hand sign for Love">
+                    <p>I Love You</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="scan" class="section bg-light-blue">
+            <h2 class="section-title fade-in">Scan in Real-time</h2>
+            <div class="demo-container">
+                <div class="demo-card fade-in delay-1">
+                    <h3>Sign to Text/Speech</h3>
+                    <div class="video-placeholder">
+                        <i class="fas fa-video"></i>
+                        <p>Video Input Placeholder</p>
+                    </div>
+                    <div class="output-box">
+                        <p>Sign language translation will appear here...</p>
+                    </div>
+                </div>
+                <div class="demo-card fade-in delay-2">
+                    <h3>Text/Speech to Sign</h3>
+                    <div class="input-box">
+                        <textarea placeholder="Type something to translate..."></textarea>
+                        <button aria-label="Translate Text to Sign Language"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                    <div class="sign-placeholder">
+                        <i class="fas fa-hand-spock"></i>
+                        <p>Sign animation will appear here...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documentation" class="section">
+            <h2 class="section-title fade-in">Documentation & Accessibility</h2>
+            <div class="card fade-in delay-1">
+                <p>SIGNBRIDGE is built on the principle of **open access**. Our core translation technology is **completely free** for all users, with a commitment to making it a public good. We believe that communication should never be a paid service. Our open-source documentation provides a comprehensive guide for developers and researchers who want to contribute to the project and help us expand to new sign languages.</p>
+                <a href="#" class="cta-button" style="margin-top: 2rem;">Read Documentation</a>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section bg-light-blue">
+            <h2 class="section-title fade-in">What Our Users Say</h2>
+            <div class="testimonials-container fade-in delay-1">
+                <div class="testimonial-card">
+                    <p>"SIGNBRIDGE is a brilliant idea that could truly break down barriers. The real-time demo is incredibly promising."</p>
+                    <cite>- A. Sharma, Advocate for the Deaf Community</cite>
+                </div>
+                <div class="testimonial-card">
+                    <p>"As a sign language user, this tool would make communicating with my hearing friends and family so much easier."</p>
+                    <cite>- R. Kumar, Community Member</cite>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="section">
+            <h2 class="section-title fade-in">Technologies Used</h2>
+            <div class="tech-icons fade-in delay-1">
+                <div class="tech-icon-card">
+                    <i class="fab fa-html5"></i>
+                    <p>HTML</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <p>CSS</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fab fa-js-square"></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fab fa-react"></i>
+                    <p>React</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fab fa-python"></i>
+                    <p>Python</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fas fa-brain"></i>
+                    <p>TensorFlow</p>
+                </div>
+                <div class="tech-icon-card">
+                    <i class="fas fa-camera"></i>
+                    <p>OpenCV</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="partners" class="section">
+            <h2 class="section-title fade-in">Our Partners</h2>
+            <div class="partners-logos fade-in delay-1">
+                <div class="partner-logo-card">
+                    <img src="https://via.placeholder.com/150x50.png?text=IBM" alt="IBM Logo">
+                </div>
+                <div class="partner-logo-card">
+                    <img src="https://via.placeholder.com/150x50.png?text=Microsoft" alt="Microsoft Logo">
+                </div>
+                <div class="partner-logo-card">
+                    <img src="https://via.placeholder.com/150x50.png?text=Google" alt="Google Logo">
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="section bg-light-blue">
+            <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item fade-in delay-1">
+                    <h3>What languages will SIGNBRIDGE support?</h3>
+                    <p>Initially, we plan to support American Sign Language (ASL). We aim to expand to other sign languages like BSL and ISL in the future.</p>
+                </div>
+                <div class="faq-item fade-in delay-2">
+                    <h3>Is the app free to use?</h3>
+                    <p>Yes, the core communication features will be free. We may introduce premium features for advanced learners in the future.</p>
+                </div>
+                <div class="faq-item fade-in delay-3">
+                    <h3>Can I contribute to the project?</h3>
+                    <p>Absolutely! Our project is open-source. You can find the code on our GitHub page and contribute to its development.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about-us" class="section">
+            <h2 class="section-title fade-in">About Us</h2>
+            <div class="team-cards">
+                <div class="team-card fade-in delay-1">
+                    <div class="team-photo"></div>
+                    <h3>Team Member 1</h3>
+                    <p>Role</p>
+                </div>
+                <div class="team-card fade-in delay-2">
+                    <div class="team-photo"></div>
+                    <h3>Team Member 2</h3>
+                    <p>Role</p>
+                </div>
+                <div class="team-card fade-in delay-3">
+                    <div class="team-photo"></div>
+                    <h3>Team Member 3</h3>
+                    <p>Role</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:contact@signbridge.com">contact@signbridge.com</a></p>
+            </div>
+            <div class="social-links">
+                <h3>Connect</h3>
+                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+        <p class="footer-text">Thank You for Visiting! &copy; 2025 SIGNBRIDGE</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
